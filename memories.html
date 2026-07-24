@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Beautiful Memories ❤️</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Allura&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<section class="memory-page">
+
+    <h1>Beautiful Memories ❤️</h1>
+
+    <p class="memory-subtitle">
+        Every picture tells a beautiful story...
+    </p>
+
+    <div class="slider">
+
+        <div class="image-container">
+
+            <img id="memoryImage"
+                 src="images/image1.jpeg"
+                 alt="Memory">
+
+            <div class="image-overlay">
+                <p id="hoverMessage"></p>
+            </div>
+
+        </div>
+
+        <!-- Buttons Image ke Niche -->
+        <div class="button-row">
+
+    <button id="prevBtn" class="circle-btn">
+        &#10094;
+    </button>
+
+    <button id="nextBtn" class="circle-btn">
+        &#10095;
+    </button>
+
+</div>
+
+    </div>
+
+    <p id="imageCaption"></p>
+
+    <p id="imageCounter">
+        01 / 23
+    </p>
+
+    <a href="birthday.html">
+        <button class="continue-btn">
+            🎂 Open Birthday Surprise
+        </button>
+    </a>
+
+</section>
+<audio id="bgMusic" loop>
+    <source src="music/beautiful-memory.mp3" type="audio/mpeg">
+</audio>
+
+<script src="memories.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
