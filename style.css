@@ -282,7 +282,15 @@ MEMORY PAGE
 
     border-radius:15px;
 
-    transition:.5s;
+    opacity:1;
+
+    transition:
+        opacity .25s ease,
+        transform .35s ease;
+
+    backface-visibility:hidden;
+    transform:translateZ(0);
+    will-change:opacity, transform;
 
 }
 
@@ -834,7 +842,30 @@ transition:.3s;
 transform:scale(1.05);
 
 }
+/* Mobile View */
+@media (max-width:768px){
 
+    .letter-card{
+
+        width:90%;
+        padding:25px 20px;
+
+    }
+
+    .letter-card h1{
+
+        font-size:30px;
+
+    }
+
+    .letter-card p{
+
+    font-size:14px;
+    line-height:1.7;
+
+}
+
+}
 /*==========================
 PAGE TRANSITION
 ==========================*/

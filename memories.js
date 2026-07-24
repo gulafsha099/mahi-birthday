@@ -139,3 +139,8 @@ const memories = [
 },
 
 ];
+// Preload all images
+memories.forEach(memory => {
+    const img = new Image();
+    img.src = memory.image;
+});

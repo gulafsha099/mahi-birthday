@@ -21,7 +21,19 @@ const counter = document.getElementById("imageCounter");
 
 if(image){
 
-image.src = memories[current].image;
+image.style.opacity = "0";
+
+setTimeout(() => {
+
+    image.src = memories[current].image;
+
+},150);
+
+image.onload = () => {
+
+    image.style.opacity = "1";
+
+};
 
 }
 
